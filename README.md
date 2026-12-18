@@ -2,7 +2,7 @@
 
 ## Contact
 
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:RomeoKilo125@gmail.com)
+[![email](https://img.shields.io/badge/email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:RomeoKeelo@proton.me)
 [![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/RomeoKilo125)
 [![resume](https://img.shields.io/badge/Resume-8A2BE2?style=for-the-badge&logo=googleDocs&logoColor=white)](./C-Ross-W-King_CV.pdf)
 
@@ -30,8 +30,9 @@
 
 ![git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
-![heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white)
 ![render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+![heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
 ![invision](https://img.shields.io/badge/InVision-FF3366?style=for-the-badge&logo=InVision&logoColor=white)
 
 ## Stats
